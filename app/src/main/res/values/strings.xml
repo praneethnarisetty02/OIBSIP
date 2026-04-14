@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Unit converter</string>
+    <string name="result">Result</string>
+    <string name="enter_value_in_cm">Enter value in cm</string>
+    <string name="convert">Convert</string>
+    <string name="unit_converter">Unit Converter</string>
+    <string name="enter_first_number">Enter first number</string>
+    <string name="add">Add</string>
+    <string name="subtract">Subtract</string>
+    <string name="enter_second_number">Enter second number</string>
+    <string name="multiply">Multiply</string>
+    <string name="divide">Divide</string>
+</resources>
